@@ -1,0 +1,17 @@
+# Datos crudos (3W pesa varios GB)
+data/*
+!data/processed/
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+# Power BI: caché local del .pbip
+dashboard/**/.pbi/localSettings.json
+dashboard/**/.pbi/cache.abf
+# LaTeX
+*.aux
+*.log
+*.out
