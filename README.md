@@ -50,3 +50,13 @@ Abrir `dashboard/dashboard_3w.pbix` con Power BI Desktop. Tiene tres páginas:
 ## Uso de IA
 
 Se usó un asistente de IA como tutor para orientar el código de PySpark, la construcción del tablero y la estructura del informe. La ejecución, el análisis y la reflexión ética fueron realizados y revisados por el autor.
+
+
+## Trabajo final: clasificación de eventos con Spark MLlib
+
+**Pregunta:** ¿pueden las variables de presión y temperatura distinguir automáticamente entre operación normal, slugging severo, inestabilidad de flujo e hidrato en pozos que el modelo no vio durante el entrenamiento?
+
+- `05_features_3w.ipynb`: núcleo de 3 sensores (P-TPT, T-TPT, P-MON-CKP) y ventanas de 5 minutos por pozo y evento (zona oro: 28.283 ventanas en `MyDrive/bigdata_3w/oro`).
+- `06_modelado_3w.ipynb`: EDA dirigido, Regresión Logística y Random Forest en Spark MLlib, con prueba en pozos no vistos (WELL-00001 y WELL-00025) y dos iteraciones de variables.
+- Resultado: el mejor modelo (Regresión Logística, iteración 2) obtuvo un F1 macro de 0,569. El hidrato se detecta con F1 0,999, la inestabilidad de forma moderada y el slugging no se generaliza. Detalle en `data/processed/resultados_modelos.csv`.
+- Documento del proceso y los ajustes del módulo: `report/final/trabajo_final.pdf`
