@@ -1,0 +1,5 @@
+﻿iteracion,modelo,f1_macro,f1_Hidrato en línea,f1_Inestabilidad de flujo,f1_Normal,f1_Slugging severo
+1,Regresión Logística,0.34,0.372,0.287,0.703,0.0
+1,Random Forest,0.439,0.995,0.059,0.642,0.059
+2,RL – iteración 2,0.569,0.999,0.443,0.835,0.0
+2,RF – iteración 2,0.468,1.0,0.173,0.699,0.0
